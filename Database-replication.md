@@ -1,0 +1,1 @@
+Reference: https://homuchen.com/posts/what-and-why-database-replication-advantage-and-disadvantage/
