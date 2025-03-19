@@ -1,1 +1,2 @@
-Welcome to the blog wiki!
+Welcome to the my blog wiki!
+[Design Pattern 設計模式](https://github.com/paulip114/blog/wiki/Design-Pattern-%E8%A8%AD%E8%A8%88%E6%A8%A1%E5%BC%8F)
