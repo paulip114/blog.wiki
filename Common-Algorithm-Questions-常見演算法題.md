@@ -1,4 +1,4 @@
-## Binary Search O(log n)
+## 1. Binary Search O(log n)
 ### Binary Search 基本形態
 ```js
 // 迴圈（Loop）
@@ -58,7 +58,7 @@ function main(array: number[], target: number): number {
 ```
 用途：[Leetcode 167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
 
-## Two pointers
+## 2. Two pointers
 ### Binary Search 基本形態
 ```ts
 function twoSum(numbers: number[], target: number): number[] {
