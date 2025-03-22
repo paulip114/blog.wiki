@@ -55,6 +55,7 @@ function fib(n) {
 
 
 ## Cheat Sheet
+![image](https://github.com/user-attachments/assets/c0a9bc29-59ad-4743-b573-0bcaa1662d72)
 ![image](https://github.com/user-attachments/assets/0f9f87d1-1c9d-4fc2-9899-f752954bb365)
 ![image](https://github.com/user-attachments/assets/d2233e21-4b30-4661-9f30-93f36c8889ee)
 
