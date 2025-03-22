@@ -53,6 +53,8 @@ function fib(n) {
 ### 📏 **5. 實際手動推估運算次數**
 假設 `n = 10`，你可以數一下實際跑了幾次，推測規則。
 
+
+## Cheat Sheet
 ![image](https://github.com/user-attachments/assets/0f9f87d1-1c9d-4fc2-9899-f752954bb365)
 ![image](https://github.com/user-attachments/assets/d2233e21-4b30-4661-9f30-93f36c8889ee)
 
