@@ -59,6 +59,8 @@ function fib(n) {
 ![image](https://github.com/user-attachments/assets/d2233e21-4b30-4661-9f30-93f36c8889ee)
 
 
+## 怎麽知道我的演算法空間複雜度是多少
+
 
 ### 📚 補充工具
 - **Big-O Cheat Sheet**（很實用）：https://www.bigocheatsheet.com/
