@@ -1,4 +1,4 @@
-## 1. Binary Search O(log n)
+## 1. Binary Search `O(log n)`
 ### Binary Search 基本形態
 ```js
 // 迴圈（Loop）
@@ -58,8 +58,8 @@ function main(array: number[], target: number): number {
 ```
 用途：[Leetcode 167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
 
-## 2. Two pointers
-### Binary Search 基本形態
+## 2. Two pointers `O(n)`
+### Two pointers 基本形態
 ```ts
 function twoSum(numbers: number[], target: number): number[] {
     let left = 0; // Pointer at the start of the array
@@ -87,6 +87,26 @@ let targetValue = 9;
 用途：[Leetcode 167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
 
 ### Sliding Window - Two pointers 之中的一個分支
+
+## Hash Map `O(n)`
+### Hash Map 基本形態
+```ts
+function twoSum(numbers: number[], target: number): number[] {
+    // Utilizing Hash map
+    const dict: Record<number, number> = {} // Hash map <number, index>
+
+    for (let i = 0; i < numbers.length; i++) {
+        const tempTarget = target - numbers[i]
+        if (tempTarget in dict) { // find if the target exit in dict
+            return [dict[tempTarget] + 1, i + 1]
+        }
+        dict[numbers[i]] = i // if not found in dict, add the current number and index into dict
+    }
+    return []
+};
+```
+用途：[Leetcode 167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
+
 
 ## 針對**已經排序** 和 **未排序** 的 array 應該選擇什麽搜尋方式
 
