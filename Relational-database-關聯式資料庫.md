@@ -222,9 +222,3 @@ LIMIT 10;
 
 效能優化是不斷迭代的
 只要資料庫是持續有在使用的，它就會隨著時間成長，而且業務需求也會隨時間改變，所以它的結構與設計也需要跟著不斷調整。但無論如何，掌握「索引」與「查詢結構」的調整，是我們優化效能的第一步。只要你養成「查詢一寫完，就用 EXPLAIN 看一下」的好習慣，長期下來就能積累不少優化經驗，讓你的 SQL 隨時都能擁有處理大量資料的餘裕喔。
-
-Reference: 
-* https://www.runoob.com/sql/sql-join.html
-* https://blog.build-school.com/2022/07/22/%E8%B3%87%E6%96%99%E5%BA%AB%E6%AD%A3%E8%A6%8F%E5%8C%96%E7%AD%86%E8%A8%98/
-* https://www.learncomputerscienceonline.com/entity-relationship-diagram/
-* https://www.bonnie-chou.com/posts/sql-performance-tuning-5-essentials-index-query-optimization
