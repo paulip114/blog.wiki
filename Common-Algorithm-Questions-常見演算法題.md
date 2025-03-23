@@ -105,6 +105,11 @@ function twoSum(numbers: number[], target: number): number[] {
     return []
 };
 ```
+1. 先 Declare 一個 Record type 的 dictionary `const dict: Record<number, number> = {}` 
+2. 在 Loop 裏面從左到右逐一查找當前數值的（tempTarget)
+3. 如果 `dict` 裏面有 `tempTarget`， 就可以 return 當前數值的 `index` 以及 `tempTarget index`（這個 case 因爲需要 return 從 1 開始的 index 所以需要 + 1）
+4. 如果 `dict` 裏面沒有 `tempTarget`，就將當前的 `value` 和 `index` 塞入 `dict`
+
 用途：[Leetcode 167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
 
 
