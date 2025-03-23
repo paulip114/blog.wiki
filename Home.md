@@ -3,6 +3,8 @@ Welcome to the my blog wiki!
 ## 演算法相關 Algorithms related
 * [Algorithms 演算法](https://github.com/paulip114/blog/wiki/Algorithms-%E6%BC%94%E7%AE%97%E6%B3%95)
 * [Common algorithms for array 常見字串演算法](https://github.com/paulip114/blog/wiki/Common-algorithms-for-array-%E5%B8%B8%E8%A6%8B%E5%AD%97%E4%B8%B2%E6%BC%94%E7%AE%97%E6%B3%95)
+* [Time Complexity 時間複雜度](https://github.com/paulip114/blog/wiki/Time-Complexity-%E6%99%82%E9%96%93%E8%A4%87%E9%9B%9C%E5%BA%A6)
+* [Space Complexity 空間複雜度](https://github.com/paulip114/blog/wiki/Space-Complexity-%E7%A9%BA%E9%96%93%E8%A4%87%E9%9B%9C%E5%BA%A6)
 
 ## 資料結構相關 Data structures related
 * [資料結構 Data Structure](https://github.com/paulip114/blog/wiki/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B-Data-Structure)
@@ -24,6 +26,9 @@ Welcome to the my blog wiki!
 ## 後端相關 Backend related
 
 ## CI/CD 相關 CI/CD related
+
+## 其他 Others
+[參數 (Parameter) vs. 引數 (Argument)](https://github.com/paulip114/blog/wiki/%E5%8F%83%E6%95%B8-(Parameter)-vs.-%E5%BC%95%E6%95%B8-(Argument))
 
 
 
