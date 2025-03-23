@@ -1,5 +1,31 @@
 Welcome to the my blog wiki!
 
+## 演算法相關 Algorithms related
+[Algorithms 演算法](https://github.com/paulip114/blog/wiki/Algorithms-%E6%BC%94%E7%AE%97%E6%B3%95)
+[Common algorithms for array 常見字串演算法](https://github.com/paulip114/blog/wiki/Common-algorithms-for-array-%E5%B8%B8%E8%A6%8B%E5%AD%97%E4%B8%B2%E6%BC%94%E7%AE%97%E6%B3%95)
+
+## 資料結構相關 Data structures related
+[資料結構 Data Structure](https://github.com/paulip114/blog/wiki/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B-Data-Structure)
+
+## 設計模式相關 Design Pattern related
 ### [Design Pattern 設計模式](https://github.com/paulip114/blog/wiki/Design-Pattern-%E8%A8%AD%E8%A8%88%E6%A8%A1%E5%BC%8F)
 ### [SOLID 原則](https://github.com/paulip114/blog/wiki/SOLID-%E5%8E%9F%E5%89%87)
+
+## 系統設計相關 System design related
+[檔案系統 File System](https://github.com/paulip114/blog/wiki/%E6%AA%94%E6%A1%88%E7%B3%BB%E7%B5%B1-File-System)
+[System Design 系統設計](https://github.com/paulip114/blog/wiki/System-Design)
+
+## 資料庫相關 Database related
 ### [Relational-database-關聯式資料庫](https://github.com/paulip114/blog/wiki/Relational-database-%E9%97%9C%E8%81%AF%E5%BC%8F%E8%B3%87%E6%96%99%E5%BA%AB)
+[https://github.com/paulip114/blog/wiki/Database-replication](https://github.com/paulip114/blog/wiki/Database-replication)
+
+## 前端相關 Frontend related
+
+## 後端相關 Backend related
+
+## CI/CD 相關 CI/CD related
+
+
+
+
+
