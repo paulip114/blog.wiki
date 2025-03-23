@@ -88,7 +88,7 @@ let targetValue = 9;
 
 ### Sliding Window - Two pointers 之中的一個分支
 
-## Hash Map `O(n)`
+## 3. Hash Map `O(n)`
 ### Hash Map 基本形態
 ```ts
 function twoSum(numbers: number[], target: number): number[] {
