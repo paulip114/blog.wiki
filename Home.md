@@ -26,6 +26,7 @@ Welcome to the my blog wiki!
 ## 後端相關 Backend related
 
 ## CI/CD 相關 CI/CD related
+[CICD Pipeline 架構及最佳實踐方式](https://github.com/paulip114/blog/wiki/CICD-Pipeline-%E6%9E%B6%E6%A7%8B%E5%8F%8A%E6%9C%80%E4%BD%B3%E5%AF%A6%E8%B8%90%E6%96%B9%E5%BC%8F)
 
 ## 其他 Others
 * [參數 (Parameter) vs. 引數 (Argument)](https://github.com/paulip114/blog/wiki/%E5%8F%83%E6%95%B8-(Parameter)-vs.-%E5%BC%95%E6%95%B8-(Argument))
