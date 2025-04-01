@@ -22,7 +22,7 @@ Welcome to the my blog wiki!
 * [Database-replication](https://github.com/paulip114/blog/wiki/Database-replication)
 
 ## 前端相關 Frontend related
-
+[Quasar](https://github.com/paulip114/blog/wiki/Quasar)
 ## 後端相關 Backend related
 
 ## CI/CD 相關 CI/CD related
