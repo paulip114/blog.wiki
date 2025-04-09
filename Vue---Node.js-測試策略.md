@@ -31,6 +31,30 @@
 - 工具建議：`Vitest`（更快更現代）或 `Jest`
 - 搭配：`@vue/test-utils`
 
+### 安裝 Vitest（單元測試 & component 測試）
+
+```bash
+npm install -D vitest vue-test-utils jsdom @testing-library/vue @vitejs/plugin-vue
+```
+
+然後在 `vite.config.ts` 裡加上 Vitest 支援（Quasar CLI 會有類似設定）：
+
+```ts
+test: {
+  environment: 'jsdom',
+  globals: true,
+  setupFiles: './src/test/setup.ts', // optional
+}
+```
+
+📁 建議目錄結構：
+```
+/src
+  /components
+    MyComponent.vue
+    MyComponent.spec.ts ← 單元測試
+```
+
 📦 範例：
 ```ts
 import { mount } from '@vue/test-utils'
@@ -56,16 +80,98 @@ test('should emit event', () => {
 - 工具：`Playwright` 或 `Cypress`
 - 可以模擬登入、填表、導航等
 
-🧪 Playwright example:
+### Cypress 安裝步驟（前端專案）
+
+### 🔧 Step 1：安裝 Cypress
+
+```bash
+npm install -D cypress
+```
+
+---
+
+### 🔧 Step 2：初始化 Cypress
+
+```bash
+npx cypress open
+```
+
+這會打開 Cypress 的 GUI 並自動建立 `cypress/` 資料夾，包含：
+
+```
+/cypress
+  /e2e
+    spec.cy.ts ← 可以改這個來寫自己的測試
+  /support
+  /fixtures
+```
+
+> 🧠 註：如果你使用 TypeScript，可以把檔名用 `.cy.ts` 或 `.spec.ts`，它都認得。
+
+
+### 🔧 Step 3：新增測試（以登入為例）
+
 ```ts
-test('should login and show dashboard', async ({ page }) => {
-  await page.goto('http://localhost:9000')
-  await page.fill('#email', 'test@example.com')
-  await page.fill('#password', '123456')
-  await page.click('button[type=submit]')
-  await expect(page).toHaveURL('/dashboard')
+// cypress/e2e/login.cy.ts
+
+describe('Login Page', () => {
+  it('logs in successfully', () => {
+    cy.visit('http://localhost:9000/login') // Quasar 本地開發網址
+    cy.get('input[name="email"]').type('test@example.com')
+    cy.get('input[name="password"]').type('123456')
+    cy.get('button[type="submit"]').click()
+    cy.url().should('include', '/dashboard')
+  })
 })
 ```
+
+---
+
+### 🔧 Step 4：在 Quasar 裡跑起你的前端（如果還沒）
+
+```bash
+quasar dev
+```
+
+然後開另一個 terminal：
+
+```bash
+npx cypress open
+```
+
+選你剛剛的 `.cy.ts` 檔案，就會看到它在 GUI 裡自動跑！
+
+---
+
+## 🚀 寫更多測試的好習慣
+
+- 建議每個使用者流程（登入、註冊、建立資料）寫一個 `.cy.ts`
+- 可以共用 login 函式放進 `cypress/support/commands.ts`
+- 如果你有 API Token 流程，可以透過 API 模擬登入來加快速度（"programmatic login"）
+
+---
+
+## 🧰 加上 script 到 `package.json`
+
+```json
+"scripts": {
+  "test:e2e": "cypress open",
+  "test:e2e:headless": "cypress run"
+}
+```
+
+這樣你用 CLI 跑也很方便：
+```bash
+npm run test:e2e
+```
+
+---
+
+✅ 現在你已經有：
+
+- Quasar 前端
+- Cypress E2E 測試
+- 可測登入、表單、按鈕流程
 
 ---
 
@@ -74,6 +180,24 @@ test('should login and show dashboard', async ({ page }) => {
 ### ✅ 1. **Unit Test**
 - 測試純函式、controller 邏輯。
 - 工具建議：`Vitest`, `Jest`, `Mocha`
+
+### 安裝 Vitest + Supertest（單元 + API 整合）
+
+```bash
+npm install -D vitest supertest
+```
+
+撰寫範例：
+```ts
+// test/user.test.ts
+import request from 'supertest'
+import app from '../src/app'
+
+test('GET /api/user', async () => {
+  const res = await request(app).get('/api/user/1')
+  expect(res.statusCode).toBe(200)
+})
+```
 
 📦 範例：
 ```ts
@@ -106,6 +230,16 @@ test('GET /api/user/123', async () => {
 })
 ```
 
+### 如果你使用 MongoDB，可以考慮裝 `mongodb-memory-server`（測試用內存DB）
+
+```bash
+npm install -D mongodb-memory-server
+```
+
+這樣測試時不會污染真實資料庫。
+
+
+
 ---
 
 ## 🧪 全流程 End-to-End 測試
@@ -114,6 +248,36 @@ test('GET /api/user/123', async () => {
 
 - 前端點擊登入 → API 驗證 → DB 回傳 → 畫面顯示
 - 可以模擬真實部署環境，最好在 CI/CD 上跑
+
+---
+
+## ✅ Coverage 工具（代碼覆蓋率）
+
+Vitest 已內建支援，直接加上：
+```bash
+npx vitest --coverage
+```
+
+會顯示：
+```
+Statements   : 85%
+Branches     : 78%
+Functions    : 90%
+Lines        : 85%
+```
+
+---
+
+## 📜 最後建議加在 `package.json` 裡的 scripts：
+
+```json
+"scripts": {
+  "test": "vitest",
+  "test:unit": "vitest run",
+  "test:e2e": "playwright test",
+  "coverage": "vitest run --coverage"
+}
+```
 
 ---
 
@@ -149,10 +313,12 @@ jobs:
 ## ✅ Bonus：測試優先順序建議（Test Pyramid）
 
 ```
-          🔼 數量少 / 慢
-      E2E Tests（Playwright）
+        🔼 數量少 / 慢
+          E2E Tests
      Integration Tests
     Unit Tests（快速、便宜）
-          🔽 數量多 / 快
+        🔽 數量多 / 快
 ```
+
+
 
