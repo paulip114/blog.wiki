@@ -30,6 +30,7 @@ Welcome to the my blog wiki!
 
 ## 後端相關 Backend related
 * [HTTP status code in RESTful API](https://github.com/paulip114/blog/wiki/HTTP-status-code-in-RESTful-API)
+* [Authenticate VS Authorize](https://github.com/paulip114/blog/wiki/Authenticate-VS-Authorize)
 * [使用者管理設計架構 ‐ User Management](https://github.com/paulip114/blog/wiki/%E4%BD%BF%E7%94%A8%E8%80%85%E7%AE%A1%E7%90%86%E8%A8%AD%E8%A8%88%E6%9E%B6%E6%A7%8B-%E2%80%90-User-Management)
 
 ## CI/CD 相關 CI/CD related
