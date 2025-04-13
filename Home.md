@@ -24,6 +24,7 @@ Welcome to the my blog wiki!
 ## 前端相關 Frontend related
 * [Quasar](https://github.com/paulip114/blog/wiki/Quasar)
 * [SSR vs SSG vs SPA – Feature Comparison](https://github.com/paulip114/blog/wiki/SSR-vs-SSG-vs-SPA-%E2%80%93-Feature-Comparison)
+* [Vue Composition API vs React Hooks](https://github.com/paulip114/blog/wiki/Vue-Composition-API-vs-React-Hooks)
 
 ## 後端相關 Backend related
 [使用者管理設計架構 ‐ User Management](https://github.com/paulip114/blog/wiki/%E4%BD%BF%E7%94%A8%E8%80%85%E7%AE%A1%E7%90%86%E8%A8%AD%E8%A8%88%E6%9E%B6%E6%A7%8B-%E2%80%90-User-Management)
