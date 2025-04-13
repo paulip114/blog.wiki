@@ -29,7 +29,8 @@ Welcome to the my blog wiki!
 * [What is a Promise](https://github.com/paulip114/blog/wiki/What-is-a-Promise)
 
 ## 後端相關 Backend related
-[使用者管理設計架構 ‐ User Management](https://github.com/paulip114/blog/wiki/%E4%BD%BF%E7%94%A8%E8%80%85%E7%AE%A1%E7%90%86%E8%A8%AD%E8%A8%88%E6%9E%B6%E6%A7%8B-%E2%80%90-User-Management)
+* [HTTP status code in RESTful API](https://github.com/paulip114/blog/wiki/HTTP-status-code-in-RESTful-API)
+* [使用者管理設計架構 ‐ User Management](https://github.com/paulip114/blog/wiki/%E4%BD%BF%E7%94%A8%E8%80%85%E7%AE%A1%E7%90%86%E8%A8%AD%E8%A8%88%E6%9E%B6%E6%A7%8B-%E2%80%90-User-Management)
 
 ## CI/CD 相關 CI/CD related
 [CICD Pipeline 架構及最佳實踐方式](https://github.com/paulip114/blog/wiki/CICD-Pipeline-%E6%9E%B6%E6%A7%8B%E5%8F%8A%E6%9C%80%E4%BD%B3%E5%AF%A6%E8%B8%90%E6%96%B9%E5%BC%8F)
