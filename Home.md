@@ -43,8 +43,8 @@ Welcome to the my blog wiki!
 [All about Git](https://github.com/paulip114/blog/wiki/All-about-Git)
 
 ## Cyber security
-[滲透測試工具：Metasploit intro by perplexity](https://github.com/paulip114/blog/wiki/%E6%BB%B2%E9%80%8F%E6%B8%AC%E8%A9%A6%E5%B7%A5%E5%85%B7%EF%BC%9AMetasploit-intro-by-perplexity)
-[Kali Linux](https://github.com/paulip114/blog/wiki/Kali-Linux)
+* [滲透測試工具：Metasploit intro by perplexity](https://github.com/paulip114/blog/wiki/%E6%BB%B2%E9%80%8F%E6%B8%AC%E8%A9%A6%E5%B7%A5%E5%85%B7%EF%BC%9AMetasploit-intro-by-perplexity)
+* [Kali Linux](https://github.com/paulip114/blog/wiki/Kali-Linux)
 
 ## 其他 Others
 * [參數 (Parameter) vs. 引數 (Argument)](https://github.com/paulip114/blog/wiki/%E5%8F%83%E6%95%B8-(Parameter)-vs.-%E5%BC%95%E6%95%B8-(Argument))
