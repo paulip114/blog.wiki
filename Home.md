@@ -42,6 +42,10 @@ Welcome to the my blog wiki!
 ## Git
 [All about Git](https://github.com/paulip114/blog/wiki/All-about-Git)
 
+## Cyber security
+[滲透測試工具：Metasploit intro by perplexity](https://github.com/paulip114/blog/wiki/%E6%BB%B2%E9%80%8F%E6%B8%AC%E8%A9%A6%E5%B7%A5%E5%85%B7%EF%BC%9AMetasploit-intro-by-perplexity)
+[Kali Linux](https://github.com/paulip114/blog/wiki/Kali-Linux)
+
 ## 其他 Others
 * [參數 (Parameter) vs. 引數 (Argument)](https://github.com/paulip114/blog/wiki/%E5%8F%83%E6%95%B8-(Parameter)-vs.-%E5%BC%95%E6%95%B8-(Argument))
 * [recursion 和 loop 分別適合什麽情景？](https://github.com/paulip114/blog/wiki/recursion-%E5%92%8C-loop-%E5%88%86%E5%88%A5%E9%81%A9%E5%90%88%E4%BB%80%E9%BA%BD%E6%83%85%E6%99%AF%EF%BC%9F)
