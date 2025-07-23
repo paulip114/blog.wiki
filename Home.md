@@ -50,7 +50,7 @@ Welcome to the my blog wiki!
 * [參數 (Parameter) vs. 引數 (Argument)](https://github.com/paulip114/blog/wiki/%E5%8F%83%E6%95%B8-(Parameter)-vs.-%E5%BC%95%E6%95%B8-(Argument))
 * [recursion 和 loop 分別適合什麽情景？](https://github.com/paulip114/blog/wiki/recursion-%E5%92%8C-loop-%E5%88%86%E5%88%A5%E9%81%A9%E5%90%88%E4%BB%80%E9%BA%BD%E6%83%85%E6%99%AF%EF%BC%9F)
 * [怎麽選擇使用 While Loop 還是 For Loop](https://github.com/paulip114/blog/wiki/%E6%80%8E%E9%BA%BD%E9%81%B8%E6%93%87%E4%BD%BF%E7%94%A8-While-Loop-%E9%82%84%E6%98%AF-For-Loop)
-* [加密貨幣套利策略][加密貨幣套利策略](https://github.com/paulip114/blog/wiki/%E5%8A%A0%E5%AF%86%E8%B2%A8%E5%B9%A3%E5%A5%97%E5%88%A9%E7%AD%96%E7%95%A5)
+* [加密貨幣套利策略](https://github.com/paulip114/blog/wiki/%E5%8A%A0%E5%AF%86%E8%B2%A8%E5%B9%A3%E5%A5%97%E5%88%A9%E7%AD%96%E7%95%A5)
 
 
 
