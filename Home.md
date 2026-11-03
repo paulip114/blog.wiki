@@ -14,9 +14,7 @@ Welcome to the my blog wiki!
 * [SOLID 原則](https://github.com/paulip114/blog/wiki/SOLID-%E5%8E%9F%E5%89%87)
 
 ## 端到端自動化交付指南
-* [text](url)
-<img width="746" height="283" alt="image" src="https://github.com/user-attachments/assets/dd5e4565-80c3-4687-b6cb-c4d43f205015" />
-
+* [End-to-End Automated Delivery Guideline](https://github.com/paulip114/blog/wiki/%E7%AB%AF%E5%88%B0%E7%AB%AF%E8%87%AA%E5%8B%95%E5%8C%96%E4%BA%A4%E4%BB%98%E6%8C%87%E5%8D%97)
 
 ## 系統設計相關 System design related
 * [檔案系統 File System](https://github.com/paulip114/blog/wiki/%E6%AA%94%E6%A1%88%E7%B3%BB%E7%B5%B1-File-System)
