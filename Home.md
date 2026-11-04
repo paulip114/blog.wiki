@@ -15,6 +15,7 @@ Welcome to the my blog wiki!
 
 ## 端到端自動化交付指南
 * [End-to-End Automated Delivery Guideline](https://github.com/paulip114/blog/wiki/%E7%AB%AF%E5%88%B0%E7%AB%AF%E8%87%AA%E5%8B%95%E5%8C%96%E4%BA%A4%E4%BB%98%E6%8C%87%E5%8D%97)
+* [高成熟度 CI CD 環境下之變更管理與 CAB 轉型架構](https://github.com/paulip114/blog/wiki/%E9%AB%98%E6%88%90%E7%86%9F%E5%BA%A6-CI-CD-%E7%92%B0%E5%A2%83%E4%B8%8B%E4%B9%8B%E8%AE%8A%E6%9B%B4%E7%AE%A1%E7%90%86%E8%88%87-CAB-%E8%BD%89%E5%9E%8B%E6%9E%B6%E6%A7%8B)
 
 ## 系統設計相關 System design related
 * [檔案系統 File System](https://github.com/paulip114/blog/wiki/%E6%AA%94%E6%A1%88%E7%B3%BB%E7%B5%B1-File-System)
