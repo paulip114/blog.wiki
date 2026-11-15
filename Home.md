@@ -14,7 +14,7 @@ Welcome to the my blog wiki!
 * [SOLID 原則](https://github.com/paulip114/blog/wiki/SOLID-%E5%8E%9F%E5%89%87)
 
 ## AI related
-[Skills for Agents](https://github.com/paulip114/blog/wiki/Skills-For-Agents)
+* [Skills for Agents](https://github.com/paulip114/blog/wiki/Skills-For-Agents)
 
 ## 端到端自動化交付指南
 * [End-to-End Automated Delivery Guideline](https://github.com/paulip114/blog/wiki/%E7%AB%AF%E5%88%B0%E7%AB%AF%E8%87%AA%E5%8B%95%E5%8C%96%E4%BA%A4%E4%BB%98%E6%8C%87%E5%8D%97)
